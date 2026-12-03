@@ -65,7 +65,7 @@ export const T: Record<string, any> = {
       badge: 'Disponível para remoto ou híbrido',
       line1: 'Micael',
       line2: 'Santana.',
-      role: 'Engenheiro de Software Fullstack Sênior',
+      role: 'Engenheiro de Software Fullstack',
       bio: 'Projeto e entrego sistemas cloud-native de ponta a ponta: microsserviços em Java 21 e Quarkus, APIs GraphQL e REST, mensageria orientada a eventos e frontends Angular que escalam. Foco em performance, segurança e código que se sustenta em produção.',
       cv: 'Baixar currículo',
       diploma: 'Baixar diploma',
@@ -91,10 +91,10 @@ export const T: Record<string, any> = {
     about: {
       eyebrow: '01 — Sobre',
       title: ['Engenharia de nível corporativo.'],
-      text: 'Sou engenheiro fullstack sênior com cerca de seis anos construindo software que precisa funcionar todos os dias: arquiteturas de microsserviços, plataformas SaaS multitenant e aplicações web modernas. Atuo do desenho da arquitetura ao deploy em Kubernetes, com qualidade medida (SonarQube, Qodana, JaCoCo) e observabilidade real (Prometheus, Grafana).',
+      text: 'Sou engenheiro de software fullstack com cerca de seis anos construindo software que precisa funcionar todos os dias: arquiteturas de microsserviços, plataformas SaaS multitenant e aplicações web modernas. Atuo do desenho da arquitetura ao deploy em Kubernetes, com qualidade medida (SonarQube, Qodana, JaCoCo) e observabilidade real (Prometheus, Grafana).',
       facts: [
         ['Nome', 'Micael Santana'],
-        ['Cargo', 'Engenheiro de Software Fullstack Sênior'],
+        ['Cargo', 'Engenheiro de Software Fullstack'],
         ['Idade', '25 anos'],
         ['Experiência', '~6 anos · backend e frontend'],
         ['Localização', 'Ribeira do Pombal/BA · remoto ou híbrido'],
@@ -140,18 +140,23 @@ export const T: Record<string, any> = {
       items: [
         {
           period: 'Atual',
-          title: 'Engenheiro de Software Fullstack Sênior',
-          text: 'Arquitetura, desenvolvimento e implantação de microsserviços escaláveis nativos em nuvem e aplicações web modernas. Foco em arquitetura de nível corporativo, soluções SaaS e engenharia de alto impacto.',
+          title: 'Engenheiro de Software Fullstack',
+          text: 'Arquitetura, desenvolvimento e implantação de microsserviços escaláveis nativos em nuvem e aplicações web modernas com Angular. Foco em arquitetura de nível corporativo, soluções SaaS e engenharia de alto impacto.',
         },
         {
-          period: '~6 anos',
-          title: 'Desenvolvimento de software · Backend & Frontend',
-          text: 'Evolução contínua de APIs, integrações, bancos de dados e interfaces, sempre com testes, CI/CD e qualidade de código como padrão.',
+          period: 'Em andamento',
+          title: 'Pentest & Análise de Vulnerabilidades',
+          text: 'Frente paralela de estudos práticos e simulações de ataque em ambiente de laboratório (web, enumeração e exploração) aplicados à visão defensiva e segurança de aplicações.',
         },
         {
           period: '2022 – 2024',
           title: 'Tecnólogo em Análise e Desenvolvimento de Sistemas',
           text: 'UNOPAR — formação superior em ADS.',
+        },
+        {
+          period: '2020 - 2024',
+          title: 'Desenvolvimento de Software · Backend & Frontend',
+          text: 'Início no desenvolvimento web com SPAs e aplicações modernas, evoluindo para consolidação em APIs, integrações, bancos de dados e interfaces, sempre com testes, CI/CD e qualidade de código como padrão.',
         },
       ],
     },
@@ -185,7 +190,7 @@ export const T: Record<string, any> = {
       badge: 'Available for remote or hybrid',
       line1: 'Micael',
       line2: 'Santana.',
-      role: 'Senior Fullstack Software Engineer',
+      role: 'Fullstack Software Engineer',
       bio: 'I design and ship cloud-native systems end to end: Java 21 and Quarkus microservices, GraphQL and REST APIs, event-driven messaging and Angular frontends that scale. Focused on performance, security and code that holds up in production.',
       cv: 'Download resume',
       diploma: 'Download diploma',
@@ -211,10 +216,10 @@ export const T: Record<string, any> = {
     about: {
       eyebrow: '01 — About',
       title: ['Enterprise-grade engineering.'],
-      text: "I'm a senior fullstack engineer with about six years building software that has to work every single day: microservice architectures, multitenant SaaS platforms and modern web apps. I work from architecture design to Kubernetes deployment, with measured quality (SonarQube, Qodana, JaCoCo) and real observability (Prometheus, Grafana).",
+      text: "I'm a full-stack engineer with about six years of experience building software that has to work every single day: microservice architectures, multitenant SaaS platforms and modern web apps. I work from architecture design to Kubernetes deployment, with measured quality (SonarQube, Qodana, JaCoCo) and real observability (Prometheus, Grafana).",
       facts: [
         ['Name', 'Micael Santana'],
-        ['Role', 'Senior Fullstack Software Engineer'],
+        ['Role', 'Fullstack Software Engineer'],
         ['Age', '25 years'],
         ['Experience', '~6 years · backend and frontend'],
         ['Location', 'Ribeira do Pombal/BA · remote or hybrid'],
@@ -260,18 +265,23 @@ export const T: Record<string, any> = {
       items: [
         {
           period: 'Current',
-          title: 'Senior Fullstack Software Engineer',
-          text: 'Architecture, development and deployment of scalable cloud-native microservices and modern web applications. Focused on enterprise-grade architecture, SaaS solutions and high-impact engineering.',
+          title: 'Full-Stack Software Engineer',
+          text: 'Architecture, development, and deployment of scalable cloud-native microservices and modern web applications with Angular. Focused on enterprise-grade architecture, SaaS solutions, and high-impact engineering.',
         },
         {
-          period: '~6 years',
-          title: 'Software development · Backend & Frontend',
-          text: 'Continuous evolution of APIs, integrations, databases and interfaces, with testing, CI/CD and code quality as the default.',
+          period: 'Ongoing',
+          title: 'Pentesting & Vulnerability Analysis',
+          text: 'Parallel track of hands-on practice and attack simulations in lab environments (web, enumeration, and exploitation) applied to a defensive mindset and application security.',
         },
         {
           period: '2022 – 2024',
           title: 'Associate Degree in Systems Analysis and Development',
           text: 'UNOPAR — higher education in Systems Analysis & Development.',
+        },
+        {
+          period: '2020-2024',
+          title: 'Software Development · Backend & Frontend',
+          text: 'Started in web development with SPAs and modern applications, evolving into deep consolidation across APIs, integrations, databases, and interfaces, always with testing, CI/CD, and code quality as standard.',
         },
       ],
     },

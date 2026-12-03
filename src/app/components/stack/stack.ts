@@ -161,7 +161,7 @@ const SPAN = [
       <div class="relative mt-6 flex flex-wrap gap-2.5">
         @for (it of group().items; track it) {
           <span
-            class="rounded-full border border-[var(--line)] bg-[var(--ink)]/70 px-4 py-2 text-sm transition-colors duration-300 hover:border-[var(--cyan)] hover:text-[var(--cyan)]"
+            class="rounded-full cursor-pointer border border-[var(--line)] bg-[var(--ink)]/70 px-4 py-2 text-sm transition-colors duration-300 hover:border-[var(--cyan)] hover:text-[var(--cyan)]"
             >{{ it }}</span
           >
         }

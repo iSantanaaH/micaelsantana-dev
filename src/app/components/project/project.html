@@ -36,7 +36,7 @@
     <!-- Grid de Destaques inferior com animação em cascata -->
     <div class="mt-16 grid grid-cols-1 gap-5 md:grid-cols-3">
       @for (item of t.highlights; track lang() + '-' + i; let i = $index) {
-        <div class="h-full animate-fade-up" [style.animation-delay]="(0.15 * (i + 1)) + 's'">
+        <div class="h-full cursor-pointer animate-fade-up" [style.animation-delay]="(0.15 * (i + 1)) + 's'">
           <div class="group h-full rounded-[28px] border border-[var(--line)] bg-[var(--ink)]/70 p-8 transition-colors duration-500 hover:border-[var(--cyan)]/50"
                [attr.data-testid]="'project-highlight-' + i">
             <span class="font-display block text-7xl font-extrabold text-transparent [-webkit-text-stroke:1px_rgba(79,216,255,0.55)] transition-transform duration-700 group-hover:-translate-y-1">
